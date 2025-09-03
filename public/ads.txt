@@ -1,0 +1,12 @@
+# ads.txt file for bravepinkhero.xyz
+# This file is used to authorize digital advertising sellers
+
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Replace pub-0000000000000000 with your actual AdSense publisher ID when approved
+
+# Additional authorized sellers can be added here
+# Format: <Field #1>, <Field #2>, <Field #3>, <Field #4>
+# Field #1: Domain name of the advertising system
+# Field #2: Publisher's Account ID
+# Field #3: Type of Account/Relationship
+# Field #4: Certification Authority ID

@@ -97,6 +97,17 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-gradient-surface pb-safe">
       <div className="container mx-auto px-4 py-4 sm:py-8 max-w-4xl">
+        {/* Navigation */}
+        <nav className="flex justify-center mb-8">
+          <div className="flex flex-wrap justify-center gap-4 text-sm">
+            <a href="/about" className="text-muted-foreground hover:text-foreground transition-colors">About</a>
+            <a href="/blog" className="text-muted-foreground hover:text-foreground transition-colors">Blog</a>
+            <a href="/contact" className="text-muted-foreground hover:text-foreground transition-colors">Contact</a>
+            <a href="/privacy-policy" className="text-muted-foreground hover:text-foreground transition-colors">Privacy</a>
+            <a href="/terms-of-service" className="text-muted-foreground hover:text-foreground transition-colors">Terms</a>
+          </div>
+        </nav>
+
         {/* Header */}
         <header className="text-center mb-6 sm:mb-12">
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold bg-gradient-duotone bg-clip-text text-transparent mb-2 sm:mb-4">
