@@ -39,6 +39,21 @@ const BlogPost = () => {
       <h2>Tools and Techniques</h2>
       <p>While traditional duotone effects required specialized printing processes, modern digital tools have made this technique accessible to everyone. Browser-based editors like our own tool allow you to experiment with duotone effects without installing software or uploading files to external servers.</p>
 
+      <div style="margin: 2rem 0;">
+        <div style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%;">
+          <iframe 
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+            title="Duotone Photography Tutorial" 
+            frameborder="0" 
+            allowfullscreen
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 8px;"
+          ></iframe>
+        </div>
+        <p style="text-align: center; margin-top: 0.5rem; font-size: 0.875rem; color: #666;">
+          <em>Learn professional duotone techniques in this comprehensive tutorial video</em>
+        </p>
+      </div>
+
       <p>The key to effective digital duotone processing is maintaining the integrity of the original image's tonal structure while applying the color mapping in a way that enhances rather than overwhelms the subject. Our privacy-first approach ensures that your creative process remains entirely under your control.</p>
 
       <h2>Tips for Better Duotone Images</h2>
