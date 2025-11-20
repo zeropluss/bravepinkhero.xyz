@@ -10,3 +10,5 @@ google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
 # Field #2: Publisher's Account ID
 # Field #3: Type of Account/Relationship
 # Field #4: Certification Authority ID
+google.com, pub-9149562153189452, DIRECT, f08c47fec0942fa0
+google.com, pub-8234889891102716, DIRECT, f08c47fec0942fa0
