@@ -279,6 +279,9 @@ const BlogPost = () => {
           <p className="text-sm text-muted-foreground">
             © 2025 Brave Pink Hero Green. Creating tools that empower creativity while respecting privacy.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

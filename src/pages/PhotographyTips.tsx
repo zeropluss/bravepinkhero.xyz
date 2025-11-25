@@ -447,6 +447,9 @@ const PhotographyTips = () => {
           <p className="text-sm text-muted-foreground">
             © 2025 Brave Pink Hero Green. Empowering creative privacy through innovative photo editing tools.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

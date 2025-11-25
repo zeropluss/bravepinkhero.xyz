@@ -128,6 +128,9 @@ const About = () => {
           <p className="text-sm text-muted-foreground">
             © 2025 Brave Pink Hero Green. Privacy-first photo editing for everyone.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>

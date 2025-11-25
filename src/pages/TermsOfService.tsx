@@ -338,6 +338,9 @@ const TermsOfService = () => {
           <p className="text-sm text-muted-foreground">
             © 2025 Brave Pink Hero Green. These terms are designed to protect both users and our service.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>
